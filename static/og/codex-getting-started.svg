@@ -55,13 +55,13 @@
   <text x="146" y="429" fill="#94A3B8" font-family="SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18">workflow</text>
   <text x="146" y="462" fill="#E2E8F0" font-family="SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22">scan  →  edit  →  build</text>
 
-  <rect x="454" y="392" width="188" height="86" rx="18" fill="#0B1220" stroke="#1E293B"/>
+  <rect x="454" y="392" width="212" height="86" rx="18" fill="#0B1220" stroke="#1E293B"/>
   <text x="480" y="429" fill="#94A3B8" font-family="SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18">status</text>
   <text x="480" y="462" fill="#34D399" font-family="SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22">build passed</text>
 
   <rect x="764" y="96" width="360" height="438" rx="32" fill="#E2E8F0" fill-opacity="0.06" stroke="#64748B"/>
-  <rect x="798" y="134" width="130" height="38" rx="19" fill="url(#accent)"/>
-  <text x="829" y="160" fill="#04121D" font-family="Arial, sans-serif" font-size="20" font-weight="700">OpenAI Codex</text>
+  <rect x="798" y="134" width="178" height="38" rx="19" fill="url(#accent)"/>
+  <text x="887" y="160" text-anchor="middle" fill="#04121D" font-family="Arial, sans-serif" font-size="20" font-weight="700">OpenAI Codex</text>
 
   <text x="798" y="232" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="58" font-weight="700">Codex 教學</text>
   <text x="798" y="294" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="32">從安裝到第一次協作</text>
@@ -69,6 +69,6 @@
   <text x="798" y="366" fill="#94A3B8" font-family="Arial, sans-serif" font-size="24">在終端機中與 AI 協作：</text>
   <text x="798" y="404" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="26">讀懂架構、改程式、跑驗證</text>
 
-  <rect x="798" y="454" width="256" height="46" rx="23" fill="#0F172A" stroke="#334155"/>
-  <text x="824" y="484" fill="#7DD3FC" font-family="SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22">samueljiang.dev/blog</text>
+  <rect x="798" y="454" width="292" height="46" rx="23" fill="#0F172A" stroke="#334155"/>
+  <text x="824" y="484" fill="#7DD3FC" font-family="SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20">jyangchisyan.github.io</text>
 </svg>
