@@ -20,6 +20,7 @@ enableRobotsTXT = true
   ShowToc = true
   ShowCodeCopyButtons = true
   ShowFullTextContent = false
+  comments = true # 啟用 Giscus 留言區（layouts/partials/comments.html）
 
   [params.assets]
     favicon = "/favicon.svg"
