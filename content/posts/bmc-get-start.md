@@ -1,6 +1,6 @@
 +++
 date = '2026-12-12T10:00:00+08:00'
-draft = true
+draft = false
 title = 'OpenBMC, Hello World：從編譯到在 QEMU 跑起第一個 BMC'
 tags = ['OpenBMC', 'BMC', '嵌入式系統', '教學']
 description = 'OpenBMC 入門實作：認識 BMC 與 OpenBMC 架構，用 Yocto 編譯映像檔，在 QEMU 中啟動，並透過 Redfish、IPMI 與 D-Bus 和它互動。'
