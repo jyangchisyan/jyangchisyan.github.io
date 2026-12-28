@@ -1,5 +1,5 @@
 baseURL = 'https://jyangchisyan.github.io/'
-languageCode = 'zh-tw'
+locale = 'zh-tw'
 defaultContentLanguage = 'zh-tw'
 title = "Samuel Jiang's Blog"
 description = "專注於後端開發、系統架構與雲端運算的技術部落格。"
