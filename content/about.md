@@ -53,7 +53,6 @@ Docker、Ansible、Vagrant
 - 利用 Ansible 與 Vagrant 實現快速部署
 - Selenium 與 Behave 的自動化測試整合
 - 協同 Nuvoton 將 Device Tree 提交至 upstream
-- 系統貓工作坊（2019）：Kernel Device Tree upstream
 
 ## 學歷
 
